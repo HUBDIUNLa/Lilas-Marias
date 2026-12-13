@@ -817,3 +817,401 @@ div[id] {
     height: 38px;
   }
 }
+
+/* ================= PÁGINA COLORIMETRÍA: TARJETAS DESPLEGABLES ================= */
+
+.colorimetria-main {
+
+padding-top: 84px;
+
+}
+
+
+
+.colorimetria-intro {
+
+background-color: var(--bg-cream);
+
+padding: 64px 48px 48px;
+
+text-align: center;
+
+}
+
+
+
+.colorimetria-eyebrow {
+
+font-size: 0.8rem;
+
+text-transform: uppercase;
+
+letter-spacing: 0.12em;
+
+color: #7A6388;
+
+margin-bottom: 10px;
+
+}
+
+
+
+.colorimetria-page-title {
+
+font-family: var(--font-serif);
+
+font-size: clamp(2.4rem, 4vw, 3.5rem);
+
+font-weight: 400;
+
+color: var(--text-heading);
+
+line-height: 1.15;
+
+margin-bottom: 14px;
+
+}
+
+
+
+.colorimetria-page-lead {
+
+max-width: 600px;
+
+margin: 0 auto;
+
+font-size: 0.98rem;
+
+line-height: 1.65;
+
+color: var(--text-story);
+
+}
+
+
+
+/* Fondos alternados por estación */
+
+.estacion-bloque {
+
+position: relative;
+
+overflow: hidden;
+
+padding: 80px 48px;
+
+}
+
+
+
+.estacion-bloque--lilac {
+
+background-color: #DFD2E6;
+
+}
+
+
+
+.estacion-bloque--lilac-alt {
+
+background-color: #E8DDF0;
+
+}
+
+
+
+.estacion-bloque--cream {
+
+background-color: #F4EFE8;
+
+}
+
+
+
+.estacion-bloque--white-soft {
+
+background-color: #FAF8F5;
+
+}
+
+
+
+.estacion-inner {
+
+position: relative;
+
+z-index: 2;
+
+max-width: 1180px;
+
+margin: 0 auto;
+
+}
+
+
+
+.estacion-header {
+
+max-width: 680px;
+
+margin: 0 auto 44px;
+
+text-align: center;
+
+}
+
+
+
+.estacion-titulo {
+
+font-family: var(--font-serif);
+
+font-size: clamp(2.1rem, 3.4vw, 3rem);
+
+font-weight: 400;
+
+color: var(--text-heading);
+
+line-height: 1.15;
+
+margin-bottom: 12px;
+
+}
+
+
+
+.estacion-descripcion {
+
+font-size: 0.95rem;
+
+line-height: 1.65;
+
+color: var(--text-story);
+
+}
+
+
+
+/* Grilla de 3 tarjetas */
+
+.tarjetas-grid {
+
+display: grid;
+
+grid-template-columns: repeat(3, minmax(0, 1fr));
+
+gap: 28px;
+
+align-items: start;
+
+}
+
+
+
+/* Tarjeta elevada: deja de verse plano sobre el fondo */
+
+.tarjeta-estacion {
+
+background-color: rgba(255, 253, 250, 0.94);
+
+border: 1px solid rgba(90, 74, 102, 0.14);
+
+box-shadow: 0 12px 28px rgba(45, 34, 54, 0.08);
+
+transition: transform 0.25s ease, box-shadow 0.25s ease;
+
+}
+
+
+
+.tarjeta-estacion:hover {
+
+transform: translateY(-4px);
+
+box-shadow: 0 18px 36px rgba(45, 34, 54, 0.12);
+
+}
+
+
+
+.tarjeta-foto {
+
+width: 100%;
+
+aspect-ratio: 4 / 5;
+
+object-fit: cover;
+
+object-position: center top;
+
+display: block;
+
+border-bottom: 1px solid rgba(90, 74, 102, 0.1);
+
+}
+
+
+
+/* Desplegable (<details> / <summary>) */
+
+.tarjeta-acordeon {
+
+width: 100%;
+
+}
+
+
+
+.tarjeta-resumen {
+
+list-style: none;
+
+cursor: pointer;
+
+display: flex;
+
+align-items: center;
+
+justify-content: space-between;
+
+gap: 12px;
+
+padding: 16px 20px;
+
+background-color: #FAF6FC;
+
+border-bottom: 1px solid transparent;
+
+transition: background-color 0.2s ease;
+
+}
+
+
+
+.tarjeta-resumen::-webkit-details-marker {
+
+display: none;
+
+}
+
+
+
+.tarjeta-resumen:hover {
+
+background-color: #F2E9F7;
+
+}
+
+
+
+.tarjeta-acordeon[open] .tarjeta-resumen {
+
+border-bottom-color: rgba(90, 74, 102, 0.12);
+
+background-color: #F3EBF8;
+
+}
+
+
+
+.tarjeta-nombre {
+
+font-family: var(--font-sans);
+
+font-size: 0.98rem;
+
+font-weight: 500;
+
+color: var(--text-heading);
+
+}
+
+
+
+.tarjeta-indicador {
+
+font-size: 1.25rem;
+
+line-height: 1;
+
+color: #6B527A;
+
+font-weight: 400;
+
+transition: transform 0.22s ease;
+
+}
+
+
+
+.tarjeta-acordeon[open] .tarjeta-indicador {
+
+transform: rotate(45deg); /* Convierte "+" en "×" al abrir */
+
+}
+
+
+
+.tarjeta-contenido {
+
+padding: 16px 20px 20px;
+
+background-color: #FFFFFF;
+
+}
+
+
+
+.tarjeta-contenido p {
+
+font-size: 0.9rem;
+
+line-height: 1.65;
+
+color: var(--text-story);
+
+text-align: left;
+
+}
+
+
+
+/* Responsive */
+
+@media (max-width: 960px) {
+
+.tarjetas-grid {
+
+grid-template-columns: 1fr;
+
+max-width: 440px;
+
+margin: 0 auto;
+
+gap: 24px;
+
+}
+
+}
+
+
+
+@media (max-width: 768px) {
+
+.colorimetria-intro {
+
+padding: 48px 24px 36px;
+
+}
+
+
+
+.estacion-bloque {
+
+padding: 60px 24px;
+
+}
+
+}
+
+
