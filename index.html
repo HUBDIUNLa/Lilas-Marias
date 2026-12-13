@@ -3,29 +3,24 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lilas Marías | Accesorios & Colorimetría</title>
+  <title>Lilas Marías | Accesorios &amp; Colorimetría</title>
 
   <link rel="icon" href="assets/img/adorno-hojas-1.ico" type="image/x-icon" />
-<link rel="shortcut icon" href="assets/img/adorno-hojas-1.ico" type="image/x-icon" />
+  <link rel="shortcut icon" href="assets/img/adorno-hojas-1.ico" type="image/x-icon" />
 
-  <!-- Tipografías similares a tu diseño -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&display=swap" rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet" />
-<link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=DM+Sans:wght@400;500&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=DM+Sans:wght@400;500&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
-<body>
-
-    <body class="page-home">
+<body class="page-home">
 
   <!-- ================= SECCIÓN 1: HEADER & HERO ================= -->
-  <header class="site-header">
-    <!-- Botón flotante para volver al inicio -->
-  <a href="#inicio" class="back-to-top" aria-label="Volver al inicio" title="Volver al inicio">↑</a>
+  <header class="site-header" id="top-header">
+    <a href="#inicio" class="back-to-top" aria-label="Volver al inicio" title="Volver al inicio">↑</a>
+
     <nav class="navbar" aria-label="Navegación principal">
-      <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
         <span></span>
         <span></span>
         <span></span>
@@ -35,7 +30,7 @@
         <li><a href="#nosotras">Nosotras</a></li>
 
         <li class="nav-dropdown">
-          <a href="#servicios" class="dropdown-trigger">Servicios ▾</a>
+          <a href="#servicios" class="dropdown-trigger" aria-expanded="false">Servicios ▾</a>
           <ul class="dropdown-menu">
             <li><a href="#servicio-colorimetria">Colorimetría</a></li>
             <li><a href="#asesoramiento-personal">Asesoramiento de imagen personal</a></li>
@@ -46,7 +41,7 @@
         </li>
 
         <li class="nav-dropdown">
-          <a href="#productos" class="dropdown-trigger">Productos ▾</a>
+          <a href="#productos" class="dropdown-trigger" aria-expanded="false">Productos ▾</a>
           <ul class="dropdown-menu">
             <li><a href="#productos-digitales">Productos digitales</a></li>
             <li><a href="#accesorios">Accesorios</a></li>
@@ -55,25 +50,24 @@
             <li hidden><a href="#indumentaria">Indumentaria</a></li>
           </ul>
         </li>
-
       </ul>
 
-
       <div class="nav-link-right">
-        <a href="https://wa.me/5492215916452?text=Hola!%20Me%20gustar%C3%ADa%20hacer%20una%20consulta" target="_blank" rel="noopener noreferrer"> <class="nav-contact">Contactanos</a>
+        <a
+          href="https://wa.me/5492215916452?text=Hola!%20Me%20gustar%C3%ADa%20hacer%20una%20consulta"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="nav-contact"
+        >Contactanos</a>
       </div>
     </nav>
   </header>
 
- <main>
+  <main>
     <section class="hero" id="inicio" aria-label="Lilas Marías"></section>
-    <!-- Acá iremos sumando las próximas secciones -->
-     <!-- ================= SECCIÓN 2: NOSOTRAS ================= -->
-           <!-- Ejemplo en Nosotras: hojitas en la esquina inferior izquierda -->
-   
-           <!-- ================= SECCIÓN 2: NOSOTRAS ================= -->
+
+    <!-- ================= SECCIÓN 2: NOSOTRAS ================= -->
     <section class="nosotras-section" id="nosotras" aria-labelledby="titulo-nosotras">
-      <!-- Borde superior izquierdo extremo -->
       <img
         src="assets/img/adorno-hojas-1.png"
         alt=""
@@ -81,8 +75,6 @@
         class="botanical-decor botanical-decor--xl pos-edge-top-left rot-right-25"
       />
 
-     
-      <!-- Borde inferior derecho extremo -->
       <img
         src="assets/img/adorno-hojas-1.png"
         alt=""
@@ -136,18 +128,15 @@
         </div>
       </div>
 
-        <div class="section-back-top">
-  <a href="#inicio" class="btn-back-top" aria-label="Volver al inicio" title="Volver al inicio">
-    <span>Volver arriba</span>
-    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-      <path d="M12 19V5M5 12l7-7 7 7"/>
-    </svg>
-  </a>
-</div>
-
+      <div class="section-back-top">
+        <a href="#inicio" class="btn-back-top" aria-label="Volver al inicio" title="Volver al inicio">
+          <span>Volver arriba</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 19V5M5 12l7-7 7 7"/>
+          </svg>
+        </a>
       </div>
     </section>
-
 
     <!-- ================= SECCIÓN 3: SERVICIOS - COLORIMETRÍA ================= -->
     <section class="servicios-section" id="servicios" aria-labelledby="titulo-colorimetria">
@@ -158,10 +147,10 @@
 
             <p>
               Es el estudio de cómo interactúan los colores con tu armonía natural —el tono de tu
-              piel, tu cabello y tus ojos— para descubrir cuáles te iluminan y cuáles te apagan, cálido o a lo frío, 
+              piel, tu cabello y tus ojos— para descubrir cuáles te iluminan y cuáles te apagan, cálido o a lo frío,
               su intensidad y su nivel de contraste, para encontrar los tonos
               que hacen que tu rostro y tu outfit, se vea más fresco, descansado y radiante.
-              Siguiendo los mismos parámetros, lo podemos aplicar a los ambientes de tu hogar, oficina o para decorar una fiesta especial, 
+              Siguiendo los mismos parámetros, lo podemos aplicar a los ambientes de tu hogar, oficina o para decorar una fiesta especial,
               identificamos la tendencia de tu paleta, y te proporcionamos opciones óptimas para el estilo de tu vida.
             </p>
 
@@ -172,9 +161,8 @@
               texturas y formas— que respeten tu estilo, tu personalidad y el momento en que los vas
               a usar, sumando piezas, objetos y productos digitales con identidad y sentido.
             </p>
-      
-            <a href="colorimetria.html" class="btn-cta" target="_blank" 
-   rel="noopener noreferrer">Explorar colorimetría</a>
+
+            <a href="colorimetria.html" class="btn-cta" target="_blank" rel="noopener noreferrer">Explorar colorimetría</a>
           </div>
 
           <div class="colorimetria-lamina-wrap">
@@ -186,194 +174,189 @@
           </div>
         </div>
 
-         <div class="section-back-top">
-  <a href="#inicio" class="btn-back-top" aria-label="Volver al inicio" title="Volver al inicio">
-    <span>Volver arriba</span>
-    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-      <path d="M12 19V5M5 12l7-7 7 7"/>
-    </svg>
-  </a>
-</div>
+        <div class="section-back-top">
+          <a href="#inicio" class="btn-back-top" aria-label="Volver al inicio" title="Volver al inicio">
+            <span>Volver arriba</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 19V5M5 12l7-7 7 7"/>
+            </svg>
+          </a>
+        </div>
       </div>
-
-      <!-- Acá iremos sumando los demás servicios (Asesoramiento personal, corporativo, Diseño, Branding) -->
     </section>
 
     <!-- ================= SERVICIO: ASESORAMIENTO DE IMAGEN PERSONAL ================= -->
-      <div class="servicio-bloque servicio-bloque--alt" id="asesoramiento-personal" aria-labelledby="titulo-asesoramiento-personal">
-        <img
-          src="assets/img/adorno-hojas-1.png"
-          alt=""
-          aria-hidden="true"
-          class="botanical-decor botanical-decor--lg pos-edge-top-right rot-left-20"
-        />
-        <img
-          src="assets/img/adorno-lila-1.png"
-          alt=""
-          aria-hidden="true"
-          class="botanical-decor botanical-decor--md pos-edge-bottom-left rot-right-25"
-        />
+    <div class="servicio-bloque servicio-bloque--alt" id="asesoramiento-personal" aria-labelledby="titulo-asesoramiento-personal">
+      <img
+        src="assets/img/adorno-hojas-1.png"
+        alt=""
+        aria-hidden="true"
+        class="botanical-decor botanical-decor--lg pos-edge-top-right rot-left-20"
+      />
+      <img
+        src="assets/img/adorno-lila-1.png"
+        alt=""
+        aria-hidden="true"
+        class="botanical-decor botanical-decor--md pos-edge-bottom-left rot-right-25"
+      />
 
-        <div class="servicio-detalle-container">
-          <div class="servicio-detalle-texto">
-            <p class="servicio-eyebrow">Servicios · Lilas Marías</p>
-            <h2 id="titulo-asesoramiento-personal" class="servicio-detalle-titulo">
-              Asesoramiento de imagen personal
-            </h2>
+      <div class="servicio-detalle-container">
+        <div class="servicio-detalle-texto">
+          <p class="servicio-eyebrow">Servicios · Lilas Marías</p>
+          <h2 id="titulo-asesoramiento-personal" class="servicio-detalle-titulo">
+            Asesoramiento de imagen personal
+          </h2>
 
-            <p>
-              Un acompañamiento cercano y a medida para que tu estilo cotidiano, tus prendas y tus
-              accesorios reflejen quién sos hoy, combinando armonía cromática, proporciones y
-              funcionalidad sin fórmulas rígidas.
-            </p>
+          <p>
+            Un acompañamiento cercano y a medida para que tu estilo cotidiano, tus prendas y tus
+            accesorios reflejen quién sos hoy, combinando armonía cromática, proporciones y
+            funcionalidad sin fórmulas rígidas.
+          </p>
 
-            <ul class="servicio-puntos">
-              <li>Diagnóstico de estilo personal, estilo de vida y momentos de uso.</li>
-              <li>Selección de paletas, metales, texturas y accesorios acordes a tu armonía.</li>
-              <li>Curaduría de looks o piezas para el día a día y ocasiones especiales.</li>
-            </ul>
+          <ul class="servicio-puntos">
+            <li>Diagnóstico de estilo personal, estilo de vida y momentos de uso.</li>
+            <li>Selección de paletas, metales, texturas y accesorios acordes a tu armonía.</li>
+            <li>Curaduría de looks o piezas para el día a día y ocasiones especiales.</li>
+          </ul>
 
-         <a href="proximamente.html" class="btn-cta">Próximamente 2027</a>
-          </div>
-
-          <div class="servicio-detalle-card">
-            <img
-              src="assets/img/asesoramiento-personal.png"
-              alt="Propuesta de asesoramiento de imagen personal y selección de accesorios de Lilas Marías"
-              class="servicio-detalle-foto"
-            />
-          </div>
+          <a href="proximamente.html" class="btn-cta">Próximamente 2027</a>
         </div>
 
-          <div class="section-back-top">
-  <a href="#inicio" class="btn-back-top" aria-label="Volver al inicio" title="Volver al inicio">
-    <span>Volver arriba</span>
-    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-      <path d="M12 19V5M5 12l7-7 7 7"/>
-    </svg>
-  </a>
-</div>
+        <div class="servicio-detalle-card">
+          <img
+            src="assets/img/asesoramiento-personal.png"
+            alt="Propuesta de asesoramiento de imagen personal y selección de accesorios de Lilas Marías"
+            class="servicio-detalle-foto"
+          />
+        </div>
       </div>
 
-      <!-- ================= SERVICIO: ASESORAMIENTO DE IMAGEN CORPORATIVA ================= -->
-      <div class="servicio-bloque servicio-bloque--cream" id="asesoramiento-corporativo" aria-labelledby="titulo-asesoramiento-corporativo">
-        <img
-          src="assets/img/adorno-lila-1.png"
-          alt=""
-          aria-hidden="true"
-          class="botanical-decor botanical-decor--lg pos-edge-top-left rot-left-20"
-        />
-        <img
-          src="assets/img/adorno-hojas-1.png"
-          alt=""
-          aria-hidden="true"
-          class="botanical-decor botanical-decor--md pos-edge-bottom-right rot-right-25"
-        />
+      <div class="section-back-top">
+        <a href="#inicio" class="btn-back-top" aria-label="Volver al inicio" title="Volver al inicio">
+          <span>Volver arriba</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 19V5M5 12l7-7 7 7"/>
+          </svg>
+        </a>
+      </div>
+    </div>
 
-        <div class="servicio-detalle-container">
-          <div class="servicio-detalle-texto">
-            <p class="servicio-eyebrow">Servicios · Lilas Marías</p>
-            <h2 id="titulo-asesoramiento-corporativo" class="servicio-detalle-titulo">
-              Asesoramiento de imagen corporativa
-            </h2>
+    <!-- ================= SERVICIO: ASESORAMIENTO DE IMAGEN CORPORATIVA ================= -->
+    <div class="servicio-bloque servicio-bloque--cream" id="asesoramiento-corporativo" aria-labelledby="titulo-asesoramiento-corporativo">
+      <img
+        src="assets/img/adorno-lila-1.png"
+        alt=""
+        aria-hidden="true"
+        class="botanical-decor botanical-decor--lg pos-edge-top-left rot-left-20"
+      />
+      <img
+        src="assets/img/adorno-hojas-1.png"
+        alt=""
+        aria-hidden="true"
+        class="botanical-decor botanical-decor--md pos-edge-bottom-right rot-right-25"
+      />
 
-            <p>
-              Acompañamos a equipos, marcas y espacios profesionales para construir una presencia
-              coherente, cuidada y alineada con la identidad de la organización, desde la estética
-              visual hasta la experiencia cotidiana.
-            </p>
+      <div class="servicio-detalle-container">
+        <div class="servicio-detalle-texto">
+          <p class="servicio-eyebrow">Servicios · Lilas Marías</p>
+          <h2 id="titulo-asesoramiento-corporativo" class="servicio-detalle-titulo">
+            Asesoramiento de imagen corporativa
+          </h2>
 
-            <ul class="servicio-puntos">
-              <li>Criterios de imagen, vestimenta y accesorios alineados a la cultura del equipo.</li>
-              <li>Armonía cromática y estética para presentaciones, eventos, atención al público y espacios.</li>
-              <li>Guías prácticas y propuestas a medida para equipos, emprendimientos o empresas.</li>
-            </ul>
+          <p>
+            Acompañamos a equipos, marcas y espacios profesionales para construir una presencia
+            coherente, cuidada y alineada con la identidad de la organización, desde la estética
+            visual hasta la experiencia cotidiana.
+          </p>
 
-            <a href="proximamente.html" class="btn-cta">Próximamente 2027</a>
-           <a href="asesoramiento-corporativo.html" class="btn-cta" hidden>Ver más sobre imagen corporativa</a>
-          </div>
+          <ul class="servicio-puntos">
+            <li>Criterios de imagen, vestimenta y accesorios alineados a la cultura del equipo.</li>
+            <li>Armonía cromática y estética para presentaciones, eventos, atención al público y espacios.</li>
+            <li>Guías prácticas y propuestas a medida para equipos, emprendimientos o empresas.</li>
+          </ul>
 
-          <div class="servicio-detalle-card">
-            <img
-              src="assets/img/asesoramiento-corporativo.png"
-              alt="Propuesta de asesoramiento de imagen corporativa y armonía estética de Lilas Marías"
-              class="servicio-detalle-foto"
-            />
-          </div>
+          <a href="proximamente.html" class="btn-cta">Próximamente 2027</a>
+          <a href="asesoramiento-corporativo.html" class="btn-cta" hidden>Ver más sobre imagen corporativa</a>
         </div>
 
-          <div class="section-back-top">
-  <a href="#inicio" class="btn-back-top" aria-label="Volver al inicio" title="Volver al inicio">
-    <span>Volver arriba</span>
-    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-      <path d="M12 19V5M5 12l7-7 7 7"/>
-    </svg>
-  </a>
-</div>
-
+        <div class="servicio-detalle-card">
+          <img
+            src="assets/img/asesoramiento-corporativo.png"
+            alt="Propuesta de asesoramiento de imagen corporativa y armonía estética de Lilas Marías"
+            class="servicio-detalle-foto"
+          />
+        </div>
       </div>
 
-      <!-- ================= SERVICIO: DISEÑO ================= -->
-      <div class="servicio-bloque" id="servicio-diseno" aria-labelledby="titulo-servicio-diseno">
-        <img
-          src="assets/img/adorno-hojas-1.png"
-          alt=""
-          aria-hidden="true"
-          class="botanical-decor botanical-decor--xl pos-edge-top-right rot-left-35"
-        />
-        <img
-          src="assets/img/adorno-lila-1.png"
-          alt=""
-          aria-hidden="true"
-          class="botanical-decor botanical-decor--md pos-edge-bottom-left rot-right-25"
-        />
+      <div class="section-back-top">
+        <a href="#inicio" class="btn-back-top" aria-label="Volver al inicio" title="Volver al inicio">
+          <span>Volver arriba</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 19V5M5 12l7-7 7 7"/>
+          </svg>
+        </a>
+      </div>
+    </div>
 
-        <div class="servicio-detalle-container">
-          <div class="servicio-detalle-texto">
-            <p class="servicio-eyebrow">Servicios · Lilas Marías</p>
-            <h2 id="titulo-servicio-diseno" class="servicio-detalle-titulo">
-              Diseño
-            </h2>
+    <!-- ================= SERVICIO: DISEÑO ================= -->
+    <div class="servicio-bloque" id="servicio-diseno" aria-labelledby="titulo-servicio-diseno">
+      <img
+        src="assets/img/adorno-hojas-1.png"
+        alt=""
+        aria-hidden="true"
+        class="botanical-decor botanical-decor--xl pos-edge-top-right rot-left-35"
+      />
+      <img
+        src="assets/img/adorno-lila-1.png"
+        alt=""
+        aria-hidden="true"
+        class="botanical-decor botanical-decor--md pos-edge-bottom-left rot-right-25"
+      />
 
-            <p>
-              Pensamos el diseño como un puente entre los objetos que nos acompañan y los lugares
-              que habitamos. Creamos piezas personalizadas con identidad y asesoramos en la armonía
-              estética y cromática de tus espacios cotidianos.
-            </p>
+      <div class="servicio-detalle-container">
+        <div class="servicio-detalle-texto">
+          <p class="servicio-eyebrow">Servicios · Lilas Marías</p>
+          <h2 id="titulo-servicio-diseno" class="servicio-detalle-titulo">
+            Diseño
+          </h2>
 
-            <ul class="servicio-puntos">
-              <li>Diseño a medida de gifts, stickers, souvenirs, indumentaria y accesorios.</li>
-              <li>Asesoramiento estético y selección de paletas para espacios del hogar y la oficina.</li>
-              <li>Combinación de texturas, materiales y detalles funcionales con sello propio.</li>
-            </ul>
+          <p>
+            Pensamos el diseño como un puente entre los objetos que nos acompañan y los lugares
+            que habitamos. Creamos piezas personalizadas con identidad y asesoramos en la armonía
+            estética y cromática de tus espacios cotidianos.
+          </p>
 
-             <a href="proximamente.html" class="btn-cta">Próximamente 2027</a>
-            <a href="diseno.html" class="btn-cta" hidden>Explorar servicio de diseño</a>
-          </div>
+          <ul class="servicio-puntos">
+            <li>Diseño a medida de gifts, stickers, souvenirs, indumentaria y accesorios.</li>
+            <li>Asesoramiento estético y selección de paletas para espacios del hogar y la oficina.</li>
+            <li>Combinación de texturas, materiales y detalles funcionales con sello propio.</li>
+          </ul>
 
-          <div class="servicio-detalle-card">
-            <img
-              src="assets/img/servicio-diseno1.png"
-              alt="Diseño de piezas personalizadas y asesoramiento estético de espacios por Lilas Marías"
-              class="servicio-detalle-foto"
-            />
-          </div>
+          <a href="proximamente.html" class="btn-cta">Próximamente 2027</a>
+          <a href="diseno.html" class="btn-cta" hidden>Explorar servicio de diseño</a>
         </div>
 
-          <div class="section-back-top">
-  <a href="#inicio" class="btn-back-top" aria-label="Volver al inicio" title="Volver al inicio">
-    <span>Volver arriba</span>
-    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-      <path d="M12 19V5M5 12l7-7 7 7"/>
-    </svg>
-  </a>
-</div>
-
+        <div class="servicio-detalle-card">
+          <img
+            src="assets/img/servicio-diseno1.png"
+            alt="Diseño de piezas personalizadas y asesoramiento estético de espacios por Lilas Marías"
+            class="servicio-detalle-foto"
+          />
+        </div>
       </div>
 
-      <!-- ================= PRODUCTOS: ACCESORIOS ================= -->
+      <div class="section-back-top">
+        <a href="#inicio" class="btn-back-top" aria-label="Volver al inicio" title="Volver al inicio">
+          <span>Volver arriba</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 19V5M5 12l7-7 7 7"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- ================= PRODUCTOS: ACCESORIOS ================= -->
     <section class="accesorios-section" id="accesorios" aria-label="Accesorios de Lilas Marías">
-      <!-- Bloque 1: Un Accesorio para tu colorimetría (fondo lila) -->
       <article class="accesorio-split accesorio-split--lilac">
         <img
           src="assets/img/adorno-hojas-1.png"
@@ -404,7 +387,6 @@
         </div>
       </article>
 
-      <!-- Bloque 2: De mí para mí (fondo crema) -->
       <article class="accesorio-split accesorio-split--cream">
         <img
           src="assets/img/adorno-lila-1.png"
@@ -435,7 +417,6 @@
         </div>
       </article>
 
-      <!-- Bloque 3: Solo porque si (fondo lila) -->
       <article class="accesorio-split accesorio-split--lilac">
         <img
           src="assets/img/adorno-hojas-1.png"
@@ -468,120 +449,142 @@
     </section>
 
     <section class="site-prefooter" aria-label="Mensaje de marca">
-  <p class="prefooter-text">
-    Piezas, colorimetría, diseño y objetos pensados para acompañar tu identidad.
-  </p>
-</section>
-
-    <footer class="site-footer">
-  <div class="footer-container">
-    <!-- Columna 1: Marca -->
-    <div class="footer-brand">
-      <a href="index.html" class="footer-logo" aria-label="Lilas Marías - Inicio">
-        <img src="img/lilas_marias_logo_transparente.png" alt="Lilas Marías">
-      </a>
-     
-    </div>
-
-    <!-- Columna 2: Navegación -->
-    <div class="footer-col">
-      <h3 class="footer-title">Navegación</h3>
-      <ul class="footer-links">
-        <li><a href="index.html#inicio">Inicio</a></li>
-        <li><a href="index.html#nosotras">Nosotras</a></li>
-        <li><a href="colorimetria.html">Colorimetría</a></li>
-        <li><a href="index.html#contactanos">Contactanos</a></li>
-      </ul>
-    </div>
-
-    <!-- Columna 3: Servicios -->
-    <div class="footer-col">
-      <h3 class="footer-title">Servicios</h3>
-      <ul class="footer-links">
-        <li><a href="colorimetria.html">Colorimetría</a></li>
-        <li><a href="index.html#asesoramiento-personal">Asesoramiento personal</a></li>
-        <li><a href="index.html#asesoramiento-corporativo">Asesoramiento corporativo</a></li>
-        <li><a href="index.html#servicio-diseno">Diseño</a></li>
-        <li><a href="index.html#branding">Branding</a></li>
-      </ul>
-    </div>
-
-    <!-- Columna 4: Productos y Contacto -->
-    <div class="footer-col">
-      <h3 class="footer-title">Productos</h3>
-      <ul class="footer-links">
-        <li><a href="index.html#productos-digitales">Productos digitales</a></li>
-        <li><a href="index.html#accesorios">Accesorios</a></li>
-        <li><a href="index.html#deco">Deco</a></li>
-        <li><a href="index.html#diseno">Diseño</a></li>
-        <li><a href="index.html#indumentaria">Indumentaria</a></li>
-      </ul>
-    </div>
-  </div>
-
-  <!-- Barra inferior: Redes, WhatsApp y Copyright -->
-  <div class="footer-bottom">
-    <p class="footer-copy">© 2026 Lilas Marías · Todos los derechos reservados.</p>
-    <div class="footer-socials">
-      <a href="https://wa.me/5492215916452?text=Hola!%20Me%20gustar%C3%ADa%20hacer%20una%20consulta" target="_blank" rel="noopener noreferrer">
-     <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.07c-.25.7-1.43 1.34-1.98 1.43-.51.08-1.15.12-1.86-.11-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.26-5.06-4.46-.15-.2-1.21-1.61-1.21-3.07s.77-2.18 1.04-2.48c.27-.3.6-.37.8-.37.2 0 .4.01.57.02.18.01.43-.07.67.51.25.6.85 2.07.92 2.22.08.15.13.32.03.52-.1.2-.15.32-.3.5-.15.18-.31.4-.45.54-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.12 1.35 2.42 1.5.3.15.48.12.65-.07.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.28.1 1.75.83 2.05.98.3.15.5.22.57.35.08.12.08.72-.17 1.42z"/>
-    </svg> </a>
-      <span>·</span>
-      <a href="https://instagram.com/lilas.marias" target="_blank" rel="noopener noreferrer"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-      <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25zM12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/>
-    </svg></a>
-    
-    </div>
-  </div>
-</footer>
-
+      <p class="prefooter-text">
+        Piezas, colorimetría, diseño y objetos pensados para acompañar tu identidad.
+      </p>
+    </section>
   </main>
 
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo" aria-label="Lilas Marías - Inicio">
+          <img src="img/lilas_marias_logo_transparente.png" alt="Lilas Marías" />
+        </a>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-title">Navegación</h3>
+        <ul class="footer-links">
+          <li><a href="index.html#inicio">Inicio</a></li>
+          <li><a href="index.html#nosotras">Nosotras</a></li>
+          <li><a href="colorimetria.html">Colorimetría</a></li>
+          <li><a href="index.html#contactanos">Contactanos</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-title">Servicios</h3>
+        <ul class="footer-links">
+          <li><a href="colorimetria.html">Colorimetría</a></li>
+          <li><a href="index.html#asesoramiento-personal">Asesoramiento personal</a></li>
+          <li><a href="index.html#asesoramiento-corporativo">Asesoramiento corporativo</a></li>
+          <li><a href="index.html#servicio-diseno">Diseño</a></li>
+          <li><a href="index.html#branding">Branding</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-title">Productos</h3>
+        <ul class="footer-links">
+          <li><a href="index.html#productos-digitales">Productos digitales</a></li>
+          <li><a href="index.html#accesorios">Accesorios</a></li>
+          <li><a href="index.html#deco">Deco</a></li>
+          <li><a href="index.html#diseno">Diseño</a></li>
+          <li><a href="index.html#indumentaria">Indumentaria</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2026 Lilas Marías · Todos los derechos reservados.</p>
+      <div class="footer-socials">
+        <a href="https://wa.me/5492215916452?text=Hola!%20Me%20gustar%C3%ADa%20hacer%20una%20consulta" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.07c-.25.7-1.43 1.34-1.98 1.43-.51.08-1.15.12-1.86-.11-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.26-5.06-4.46-.15-.2-1.21-1.61-1.21-3.07s.77-2.18 1.04-2.48c.27-.3.6-.37.8-.37.2 0 .4.01.57.02.18.01.43-.07.67.51.25.6.85 2.07.92 2.22.08.15.13.32.03.52-.1.2-.15.32-.3.5-.15.18-.31.4-.45.54-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.12 1.35 2.42 1.5.3.15.48.12.65-.07.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.28.1 1.75.83 2.05.98.3.15.5.22.57.35.08.12.08.72-.17 1.42z"/>
+          </svg>
+        </a>
+        <span>·</span>
+        <a href="https://instagram.com/lilas.marias" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25zM12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
   <script>
-    // Menú móvil
+    const header = document.getElementById('top-header');
+    const backToTop = document.querySelector('.back-to-top');
     const toggle = document.querySelector('.menu-toggle');
     const navLeft = document.querySelector('.nav-links-left');
+    const dropdowns = document.querySelectorAll('.nav-dropdown');
 
+    // Estado del header y botón flotante al hacer scroll
+    const handleScroll = () => {
+      const scrolled = window.scrollY > 40;
+      if (header) header.classList.toggle('is-scrolled', scrolled);
+      if (backToTop) backToTop.classList.toggle('is-visible', window.scrollY > 300);
+    };
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    handleScroll();
+
+    // Menú hamburguesa en móvil
     if (toggle && navLeft) {
       toggle.addEventListener('click', (e) => {
         e.stopPropagation();
         const expanded = toggle.getAttribute('aria-expanded') === 'true';
-        toggle.setAttribute('aria-expanded', !expanded);
+        toggle.setAttribute('aria-expanded', String(!expanded));
         navLeft.classList.toggle('active');
+      });
+
+      // Cerrar menú al tocar un enlace final (no trigger de dropdown)
+      navLeft.querySelectorAll('a:not(.dropdown-trigger)').forEach((link) => {
+        link.addEventListener('click', () => {
+          navLeft.classList.remove('active');
+          toggle.setAttribute('aria-expanded', 'false');
+          dropdowns.forEach((d) => d.classList.remove('is-open'));
+        });
       });
     }
 
-    // Dropdowns: abrir/cerrar al click y cerrar al clickear afuera o apretar Escape
-    const dropdowns = document.querySelectorAll('.nav-dropdown');
-
+    // Dropdowns accesibles al click
     dropdowns.forEach((dropdown) => {
       const trigger = dropdown.querySelector('.dropdown-trigger');
+      if (!trigger) return;
 
       trigger.addEventListener('click', (e) => {
         e.preventDefault();
         e.stopPropagation();
 
         const isOpen = dropdown.classList.contains('is-open');
-
-        // Cierra cualquier otro dropdown abierto
-        dropdowns.forEach((d) => d.classList.remove('is-open'));
+        dropdowns.forEach((d) => {
+          d.classList.remove('is-open');
+          const t = d.querySelector('.dropdown-trigger');
+          if (t) t.setAttribute('aria-expanded', 'false');
+        });
 
         if (!isOpen) {
           dropdown.classList.add('is-open');
+          trigger.setAttribute('aria-expanded', 'true');
         }
       });
     });
 
-    // Cerrar al hacer click en cualquier otra parte de la página
     document.addEventListener('click', () => {
-      dropdowns.forEach((d) => d.classList.remove('is-open'));
+      dropdowns.forEach((d) => {
+        d.classList.remove('is-open');
+        const t = d.querySelector('.dropdown-trigger');
+        if (t) t.setAttribute('aria-expanded', 'false');
+      });
     });
 
-    // Cerrar con tecla Escape
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') {
         dropdowns.forEach((d) => d.classList.remove('is-open'));
+        if (navLeft) navLeft.classList.remove('active');
+        if (toggle) toggle.setAttribute('aria-expanded', 'false');
       }
     });
   </script>
