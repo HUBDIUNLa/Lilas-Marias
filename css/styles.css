@@ -212,6 +212,28 @@ div[id] {
   background-repeat: no-repeat;
 }
 
+/* ================= HERO SECTION ================= */
+.hero {
+  width: 100%;
+  min-height: 100svh;
+  padding-top: 76px;
+  background-color: var(--bg-cream);
+  background-image: url('../assets/img/logo-hero.jpeg');
+  background-origin: content-box;
+  background-size: contain;
+  background-position: center 65%;
+  background-repeat: no-repeat;
+}
+
+@media (max-width: 900px) {
+  .hero {
+    min-height: 75svh;
+    padding-top: 68px;
+    background-size: 80% auto;
+    background-position: center 70%;
+  }
+}
+
 /* ================= SECCIÓN 2: NOSOTRAS ================= */
 .nosotras-section {
   width: 100%;
