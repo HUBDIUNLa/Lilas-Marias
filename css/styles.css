@@ -1,3 +1,5 @@
+
+
 /* ================= VARIABLES & RESET ================= */
 :root {
   --bg-cream: #FAF8F5;
@@ -205,8 +207,8 @@ div[id] {
   min-height: 100svh;
   background-color: var(--bg-cream);
   background-image: url('../assets/img/logo-hero.jpeg');
-  background-size: cover;
-  background-position: center;
+  background-size: 80% auto;
+  background-position: center 68%;
   background-repeat: no-repeat;
 }
 
