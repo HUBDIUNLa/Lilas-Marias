@@ -818,6 +818,54 @@ div[id] {
   }
 }
 
+/* ================= AJUSTE LOGO EN HEADER Y ESPACIO EN COLORIMETRÍA ================= */
+.site-header {
+  padding: 12px 40px;
+}
+
+.site-header.is-scrolled {
+  padding: 10px 40px;
+}
+
+.navbar {
+  min-height: 54px;
+}
+
+.navbar .nav-logo img {
+  display: block;
+  width: auto !important;
+  height: 52px !important;
+  max-height: 52px !important;
+  max-width: 170px !important;
+  object-fit: contain;
+}
+
+/* Asegura que el contenido de Colorimetría empiece debajo del header fijo */
+.colorimetria-main {
+  padding-top: 96px;
+}
+
+@media (max-width: 900px) {
+  .site-header,
+  .site-header.is-scrolled {
+    padding: 10px 20px;
+  }
+
+  .navbar {
+    min-height: 48px;
+  }
+
+  .navbar .nav-logo img {
+    height: 44px !important;
+    max-height: 44px !important;
+    max-width: 140px !important;
+  }
+
+  .colorimetria-main {
+    padding-top: 84px;
+  }
+}
+
 /* ================= PÁGINA COLORIMETRÍA: TARJETAS DESPLEGABLES ================= */
 
 .colorimetria-main {
