@@ -1214,4 +1214,1100 @@ padding: 60px 24px;
 
 }
 
+/* ================= SERVICIO: ASESORAMIENTO DE IMAGEN PERSONAL ================= */
+
+.servicio-bloque--alt {
+
+background-color: #E8DDF0;
+
+}
+
+
+
+.servicio-detalle-container {
+
+position: relative;
+
+z-index: 2;
+
+max-width: 1220px;
+
+margin: 0 auto;
+
+display: grid;
+
+grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+
+gap: 64px;
+
+align-items: center;
+
+}
+
+
+
+.servicio-eyebrow {
+
+font-size: 0.8rem;
+
+text-transform: uppercase;
+
+letter-spacing: 0.1em;
+
+color: #6B527A;
+
+margin-bottom: 10px;
+
+}
+
+
+
+.servicio-detalle-titulo {
+
+font-family: var(--font-serif);
+
+font-size: clamp(2.1rem, 3.4vw, 3rem);
+
+font-weight: 400;
+
+color: var(--text-heading);
+
+line-height: 1.15;
+
+margin-bottom: 18px;
+
+}
+
+
+
+.servicio-detalle-texto p {
+
+font-size: 0.96rem;
+
+line-height: 1.65;
+
+color: var(--text-story);
+
+margin-bottom: 18px;
+
+max-width: 560px;
+
+}
+
+
+
+.servicio-puntos {
+
+list-style: none;
+
+display: flex;
+
+flex-direction: column;
+
+gap: 10px;
+
+margin-bottom: 8px;
+
+max-width: 560px;
+
+}
+
+
+
+.servicio-puntos li {
+
+position: relative;
+
+padding-left: 18px;
+
+font-size: 0.94rem;
+
+line-height: 1.55;
+
+color: var(--text-story);
+
+}
+
+
+
+.servicio-puntos li::before {
+
+content: "•";
+
+position: absolute;
+
+left: 0;
+
+color: #6B527A;
+
+font-weight: 500;
+
+}
+
+
+
+.servicio-detalle-card {
+
+background-color: rgba(255, 253, 250, 0.94);
+
+border: 1px solid rgba(90, 74, 102, 0.14);
+
+box-shadow: 0 14px 32px rgba(45, 34, 54, 0.08);
+
+padding: 14px;
+
+}
+
+
+
+.servicio-detalle-foto {
+
+width: 100%;
+
+aspect-ratio: 4 / 5;
+
+object-fit: cover;
+
+display: block;
+
+}
+
+
+
+@media (max-width: 900px) {
+
+.servicio-detalle-container {
+
+grid-template-columns: 1fr;
+
+gap: 40px;
+
+}
+
+
+
+.servicio-detalle-texto p,
+
+.servicio-puntos {
+
+max-width: 100%;
+
+}
+
+
+
+.servicio-detalle-card {
+
+max-width: 440px;
+
+width: 100%;
+
+margin: 0 auto;
+
+}
+
+}
+
+
+
+/* ================= MARCO BLANCO REUTILIZABLE PARA FOTOS Y LÁMINAS ================= */
+
+.nosotras-foto-wrap,
+
+.colorimetria-lamina-wrap {
+
+background-color: rgba(255, 253, 250, 0.94);
+
+border: 1px solid rgba(90, 74, 102, 0.14);
+
+box-shadow: 0 14px 32px rgba(45, 34, 54, 0.08);
+
+padding: 14px;
+
+width: 100%;
+
+max-width: 520px;
+
+justify-self: center;
+
+}
+
+
+
+.nosotras-foto-wrap .nosotras-foto,
+
+.colorimetria-lamina-wrap .colorimetria-lamina {
+
+width: 100%;
+
+max-width: none;
+
+height: auto;
+
+display: block;
+
+box-shadow: none; /* Evita doble sombra: la sombra va en el marco */
+
+}
+
+
+
+.nosotras-foto-wrap .nosotras-foto {
+
+aspect-ratio: 4 / 5;
+
+object-fit: cover;
+
+}
+
+
+
+@media (max-width: 900px) {
+
+.nosotras-foto-wrap,
+
+.colorimetria-lamina-wrap {
+
+max-width: 440px;
+
+padding: 12px;
+
+}
+
+
+
+.nosotras-foto-wrap .nosotras-foto {
+
+aspect-ratio: 4 / 3;
+
+}
+
+}
+
+
+
+/* ================= SERVICIO: ASESORAMIENTO DE IMAGEN CORPORATIVA ================= */
+
+.servicio-bloque--cream {
+
+background-color: #F4EFE8;
+
+}
+
+
+
+/* ================= PÁGINA PRÓXIMAMENTE 2027 ================= */
+
+.page-proximamente {
+
+min-height: 100vh;
+
+display: flex;
+
+flex-direction: column;
+
+background-color: var(--bg-lilac-soft);
+
+}
+
+
+
+.proximamente-main {
+
+flex: 1;
+
+position: relative;
+
+overflow: hidden;
+
+display: flex;
+
+align-items: center;
+
+justify-content: center;
+
+padding: 72px 24px;
+
+}
+
+
+
+.proximamente-card {
+
+position: relative;
+
+z-index: 2;
+
+max-width: 680px;
+
+width: 100%;
+
+background-color: rgba(250, 248, 245, 0.96);
+
+border: 1px solid rgba(90, 74, 102, 0.16);
+
+box-shadow: 0 16px 40px rgba(45, 34, 54, 0.09);
+
+padding: 56px 48px;
+
+text-align: center;
+
+}
+
+
+
+.proximamente-eyebrow {
+
+font-size: 0.8rem;
+
+text-transform: uppercase;
+
+letter-spacing: 0.12em;
+
+color: #6B527A;
+
+margin-bottom: 12px;
+
+}
+
+
+
+.proximamente-titulo {
+
+font-family: var(--font-serif);
+
+font-size: clamp(2.2rem, 4vw, 3.2rem);
+
+font-weight: 400;
+
+color: var(--text-heading);
+
+line-height: 1.15;
+
+margin-bottom: 18px;
+
+}
+
+
+
+.proximamente-texto {
+
+font-size: 0.98rem;
+
+line-height: 1.65;
+
+color: var(--text-story);
+
+max-width: 520px;
+
+margin: 0 auto 28px;
+
+}
+
+
+
+.proximamente-lista {
+
+list-style: none;
+
+display: flex;
+
+flex-wrap: wrap;
+
+justify-content: center;
+
+gap: 10px;
+
+margin-bottom: 28px;
+
+}
+
+
+
+.proximamente-lista li {
+
+padding: 8px 16px;
+
+background-color: #F3EBF8;
+
+border: 1px solid rgba(140, 109, 158, 0.25);
+
+font-size: 0.88rem;
+
+color: #3E3345;
+
+}
+
+
+
+.proximamente-nota {
+
+font-size: 0.92rem;
+
+line-height: 1.6;
+
+color: var(--text-story);
+
+max-width: 500px;
+
+margin: 0 auto 8px;
+
+}
+
+
+
+.proximamente-acciones {
+
+display: flex;
+
+flex-wrap: wrap;
+
+justify-content: center;
+
+gap: 14px;
+
+margin-top: 12px;
+
+}
+
+
+
+.btn-cta--outline {
+
+background-color: transparent;
+
+color: #4A3B52;
+
+}
+
+
+
+.btn-cta--outline:hover {
+
+background-color: #4A3B52;
+
+color: #FAF8F5;
+
+}
+
+
+
+@media (max-width: 640px) {
+
+.proximamente-card {
+
+padding: 40px 24px;
+
+}
+
+}
+
+
+
+[hidden] {
+
+display: none !important;
+
+}
+
+
+
+/* ================= PRODUCTOS: SECCIÓN ACCESORIOS ================= */
+
+.accesorios-section {
+
+width: 100%;
+
+}
+
+
+
+.accesorio-split {
+
+position: relative;
+
+overflow: hidden;
+
+display: grid;
+
+grid-template-columns: 1fr 1fr;
+
+min-height: 400px;
+
+}
+
+
+
+.accesorio-split--lilac {
+
+background-color: #E5D4EC;
+
+}
+
+
+
+.accesorio-split--cream {
+
+background-color: #F5F2EA;
+
+}
+
+
+
+
+
+
+
+.accesorio-media {
+
+position: relative;
+
+z-index: 2;
+
+width: 100%;
+
+height: 100%;
+
+overflow: hidden;
+
+}
+
+
+
+.accesorio-foto {
+
+width: 100%;
+
+height: 100%;
+
+min-height: 400px;
+
+object-fit: cover;
+
+display: block;
+
+}
+
+
+
+.accesorio-contenido {
+
+position: relative;
+
+z-index: 2;
+
+display: flex;
+
+flex-direction: column;
+
+align-items: center;
+
+justify-content: center;
+
+text-align: center;
+
+padding: 64px 48px;
+
+}
+
+
+
+.accesorio-titulo {
+
+font-family: var(--font-serif);
+
+font-size: clamp(2.1rem, 3.3vw, 3rem);
+
+font-weight: 400;
+
+font-style: italic;
+
+color: #1F1B24;
+
+line-height: 1.15;
+
+max-width: 440px;
+
+margin-bottom: 14px;
+
+}
+
+
+
+.accesorio-bajada {
+
+font-family: var(--font-sans);
+
+font-size: 0.95rem;
+
+line-height: 1.55;
+
+color: #3A3340;
+
+max-width: 390px;
+
+margin-bottom: 28px;
+
+}
+
+
+
+.accesorio-btn-compra {
+
+display: inline-flex;
+
+align-items: center;
+
+justify-content: center;
+
+padding: 11px 28px;
+
+border: 1px solid #4A3E52;
+
+background-color: transparent;
+
+color: #241E29;
+
+font-family: var(--font-sans);
+
+font-size: 0.88rem;
+
+font-weight: 400;
+
+text-decoration: none;
+
+transition: background-color 0.25s ease, color 0.25s ease, transform 0.2s ease;
+
+}
+
+
+
+.accesorio-btn-compra:hover {
+
+background-color: #4A3E52;
+
+color: #FAF8F5;
+
+transform: translateY(-2px);
+
+}
+
+
+
+@media (max-width: 900px) {
+
+.accesorio-split {
+
+grid-template-columns: 1fr;
+
+min-height: auto;
+
+}
+
+
+
+.accesorio-foto {
+
+min-height: 340px;
+
+max-height: 440px;
+
+}
+
+
+
+.accesorio-contenido {
+
+padding: 48px 24px 56px;
+
+}
+
+}
+
+
+
+.navbar {
+
+display: flex;
+
+align-items: center;
+
+justify-content: space-between;
+
+gap: 16px;
+
+min-height: 76px; /* Le da aire vertical si agrandás el logo */
+
+}
+
+
+
+.navbar .nav-logo {
+
+display: inline-flex;
+
+align-items: center;
+
+flex: 0 0 auto;
+
+max-height: none;
+
+overflow: visible;
+
+}
+
+
+
+.navbar .nav-logo img {
+
+display: block;
+
+width: auto !important;
+
+height: 100px !important; /* Probá 64px; si sigue chico, subí a 72px */
+
+max-width: 240px !important;
+
+max-height: 100px !important;
+
+object-fit: contain;
+
+}
+
+
+
+.site-footer {
+
+background-color: #f4efe8; /* Tono crema apenas más profundo que el fondo principal */
+
+border-top: 1px solid rgba(67, 53, 74, 0.14);
+
+color: #3a3238;
+
+padding: 56px 24px 28px;
+
+margin-top: 80px;
+
+}
+
+
+
+.footer-container {
+
+max-width: 1180px;
+
+margin: 0 auto;
+
+display: grid;
+
+grid-template-columns: 1.5fr 1fr 1fr 1fr;
+
+gap: 40px;
+
+}
+
+
+
+.footer-logo img {
+
+height: 200px;
+
+width: auto;
+
+display: block;
+
+margin-bottom: 14px;
+
+}
+
+
+
+.footer-tagline {
+
+font-size: 0.92rem;
+
+line-height: 1.6;
+
+color: #5c525a;
+
+max-width: 280px;
+
+margin: 0;
+
+}
+
+
+
+.footer-title {
+
+font-size: 0.78rem;
+
+text-transform: uppercase;
+
+letter-spacing: 0.12em;
+
+color: #43354a;
+
+margin: 0 0 16px;
+
+font-weight: 600;
+
+}
+
+
+
+.footer-links {
+
+list-style: none;
+
+padding: 0;
+
+margin: 0;
+
+display: flex;
+
+flex-direction: column;
+
+gap: 10px;
+
+}
+
+
+
+.footer-links a {
+
+text-decoration: none;
+
+color: #4f464d;
+
+font-size: 0.92rem;
+
+transition: color 0.2s ease;
+
+}
+
+
+
+.footer-links a:hover {
+
+color: #43354a;
+
+text-decoration: underline;
+
+text-underline-offset: 4px;
+
+}
+
+
+
+.footer-bottom {
+
+max-width: 1180px;
+
+margin: 44px auto 0;
+
+padding-top: 22px;
+
+border-top: 1px solid rgba(67, 53, 74, 0.12);
+
+display: flex;
+
+align-items: center;
+
+justify-content: space-between;
+
+flex-wrap: wrap;
+
+gap: 12px;
+
+font-size: 0.85rem;
+
+color: #6b6068;
+
+}
+
+
+
+.footer-copy {
+
+margin: 0;
+
+}
+
+
+
+.footer-socials {
+
+display: flex;
+
+align-items: center;
+
+gap: 10px;
+
+}
+
+
+
+.footer-socials a {
+
+color: #43354a;
+
+text-decoration: none;
+
+font-weight: 500;
+
+}
+
+
+
+.footer-socials a:hover {
+
+text-decoration: underline;
+
+text-underline-offset: 4px;
+
+}
+
+
+
+/* Responsive para tablets y celulares */
+
+@media (max-width: 900px) {
+
+.footer-container {
+
+grid-template-columns: 1fr 1fr;
+
+gap: 32px;
+
+}
+
+}
+
+
+
+@media (max-width: 560px) {
+
+.footer-container {
+
+grid-template-columns: 1fr;
+
+gap: 28px;
+
+}
+
+
+
+.footer-bottom {
+
+flex-direction: column;
+
+text-align: center;
+
+}
+
+}
+
+
+
+.site-prefooter {
+
+width: 100%;
+
+padding: 100px 10px 10px;
+
+display: flex;
+
+justify-content: center;
+
+align-items: center;
+
+text-align: center;
+
+}
+
+
+
+.prefooter-text {
+
+max-width: 780px;
+
+margin: 0 auto;
+
+text-align: center;
+
+/* Mismas características tipográficas que .footer-title */
+
+font-size: 0.78rem;
+
+text-transform: uppercase;
+
+letter-spacing: 0.12em;
+
+color: #43354a;
+
+font-weight: 600;
+
+line-height: 1.7;
+
+}
+
+
+
+html {
+
+scroll-behavior: smooth; /* Hace que suba suavemente */
+
+}
+
+
+
+.section-back-top {
+
+display: flex;
+
+justify-content: flex-left; /* Cambiá a center si la querés centrada */
+
+margin-top: 28px;
+
+}
+
+
+
+.btn-back-top {
+
+display: inline-flex;
+
+align-items: center;
+
+gap: 6px;
+
+font-size: 0.75rem;
+
+text-transform: uppercase;
+
+letter-spacing: 0.12em;
+
+color: #43354a;
+
+text-decoration: none;
+
+padding: 6px 10px;
+
+border-bottom: 1px solid transparent;
+
+transition: border-color 0.2s ease, transform 0.2s ease;
+
+}
+
+
+
+.btn-back-top:hover {
+
+border-bottom-color: #43354a;
+
+transform: translateY(-2px);
+
+}
+
 
